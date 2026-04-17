@@ -1,0 +1,14 @@
+Reflection:
+
+1. What does await do? Why do we need it?
+
+await makes JavaScript pause until a Promise like a request fetch is done before continuing. We need it because API requests take time, and without await, the code may run before the data is 
+ready, causing errors or missing data.
+
+2. What happens if the API is down? How does our code handle that?
+
+If the API is down, the request fails and throws an error the try catch block catches the error and prevents the app from crashing, then shows an error message instead.
+
+3. What's the difference between try and catch?
+
+try is where we put code that might cause an error. catch runs when an error happens and handles it so the program keeps running safely.
